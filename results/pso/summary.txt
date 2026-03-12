@@ -1,0 +1,241 @@
+
+    ==============================
+    PODSUMOWANIE P10_I10_T20
+    ==============================
+
+    Wykorzystany algorytm:          pso
+    Liczba cząsteczek:              10
+    Wymiar przestrzeni poszukiwań:  36
+
+    ------------------------------
+    Metryki jakości modelu:
+    ------------------------------
+    - Najlepszy MSE (trening):      0.452113
+    - Najlepszy MAE:                0.514795
+    - Najlepszy RMSE:               0.672394
+    - Najlepszy R2:                 0.529450
+
+    
+
+
+    
+    ==============================
+    PODSUMOWANIE P10_I10_T80
+    ==============================
+
+    Wykorzystany algorytm:          pso
+    Liczba cząsteczek:              10
+    Wymiar przestrzeni poszukiwań:  36
+
+    ------------------------------
+    Metryki jakości modelu:
+    ------------------------------
+    - Najlepszy MSE (trening):      0.366133
+    - Najlepszy MAE:                0.456043
+    - Najlepszy RMSE:               0.605089
+    - Najlepszy R2:                 0.635547
+
+    
+
+
+    
+    ==============================
+    PODSUMOWANIE P10_I50_T20
+    ==============================
+
+    Wykorzystany algorytm:          pso
+    Liczba cząsteczek:              10
+    Wymiar przestrzeni poszukiwań:  36
+
+    ------------------------------
+    Metryki jakości modelu:
+    ------------------------------
+    - Najlepszy MSE (trening):      0.023666
+    - Najlepszy MAE:                0.112570
+    - Najlepszy RMSE:               0.153838
+    - Najlepszy R2:                 0.975369
+
+    
+
+
+    
+    ==============================
+    PODSUMOWANIE P10_I50_T80
+    ==============================
+
+    Wykorzystany algorytm:          pso
+    Liczba cząsteczek:              10
+    Wymiar przestrzeni poszukiwań:  36
+
+    ------------------------------
+    Metryki jakości modelu:
+    ------------------------------
+    - Najlepszy MSE (trening):      0.117195
+    - Najlepszy MAE:                0.270275
+    - Najlepszy RMSE:               0.342338
+    - Najlepszy R2:                 0.883342
+
+    
+
+
+    
+    ==============================
+    PODSUMOWANIE P10_I100_T20
+    ==============================
+
+    Wykorzystany algorytm:          pso
+    Liczba cząsteczek:              10
+    Wymiar przestrzeni poszukiwań:  36
+
+    ------------------------------
+    Metryki jakości modelu:
+    ------------------------------
+    - Najlepszy MSE (trening):      0.054444
+    - Najlepszy MAE:                0.148705
+    - Najlepszy RMSE:               0.233332
+    - Najlepszy R2:                 0.943336
+
+    
+
+
+    
+    ==============================
+    PODSUMOWANIE P10_I100_T80
+    ==============================
+
+    Wykorzystany algorytm:          pso
+    Liczba cząsteczek:              10
+    Wymiar przestrzeni poszukiwań:  36
+
+    ------------------------------
+    Metryki jakości modelu:
+    ------------------------------
+    - Najlepszy MSE (trening):      0.084211
+    - Najlepszy MAE:                0.231484
+    - Najlepszy RMSE:               0.290191
+    - Najlepszy R2:                 0.916175
+
+    
+
+
+    
+    ==============================
+    PODSUMOWANIE P30_I10_T20
+    ==============================
+
+    Wykorzystany algorytm:          pso
+    Liczba cząsteczek:              30
+    Wymiar przestrzeni poszukiwań:  36
+
+    ------------------------------
+    Metryki jakości modelu:
+    ------------------------------
+    - Najlepszy MSE (trening):      0.299659
+    - Najlepszy MAE:                0.435323
+    - Najlepszy RMSE:               0.547411
+    - Najlepszy R2:                 0.688122
+
+    
+
+
+    
+    ==============================
+    PODSUMOWANIE P30_I10_T80
+    ==============================
+
+    Wykorzystany algorytm:          pso
+    Liczba cząsteczek:              30
+    Wymiar przestrzeni poszukiwań:  36
+
+    ------------------------------
+    Metryki jakości modelu:
+    ------------------------------
+    - Najlepszy MSE (trening):      0.270830
+    - Najlepszy MAE:                0.436932
+    - Najlepszy RMSE:               0.520413
+    - Najlepszy R2:                 0.730412
+
+    
+
+
+    
+    ==============================
+    PODSUMOWANIE P30_I50_T20
+    ==============================
+
+    Wykorzystany algorytm:          pso
+    Liczba cząsteczek:              30
+    Wymiar przestrzeni poszukiwań:  36
+
+    ------------------------------
+    Metryki jakości modelu:
+    ------------------------------
+    - Najlepszy MSE (trening):      0.019904
+    - Najlepszy MAE:                0.108616
+    - Najlepszy RMSE:               0.141080
+    - Najlepszy R2:                 0.979285
+
+    
+
+
+    
+    ==============================
+    PODSUMOWANIE P30_I50_T80
+    ==============================
+
+    Wykorzystany algorytm:          pso
+    Liczba cząsteczek:              30
+    Wymiar przestrzeni poszukiwań:  36
+
+    ------------------------------
+    Metryki jakości modelu:
+    ------------------------------
+    - Najlepszy MSE (trening):      0.089984
+    - Najlepszy MAE:                0.225165
+    - Najlepszy RMSE:               0.299974
+    - Najlepszy R2:                 0.910428
+
+    
+
+
+    
+    ==============================
+    PODSUMOWANIE P30_I100_T20
+    ==============================
+
+    Wykorzystany algorytm:          pso
+    Liczba cząsteczek:              30
+    Wymiar przestrzeni poszukiwań:  36
+
+    ------------------------------
+    Metryki jakości modelu:
+    ------------------------------
+    - Najlepszy MSE (trening):      0.003166
+    - Najlepszy MAE:                0.046656
+    - Najlepszy RMSE:               0.056269
+    - Najlepszy R2:                 0.996705
+
+    
+
+
+    
+    ==============================
+    PODSUMOWANIE P30_I100_T80
+    ==============================
+
+    Wykorzystany algorytm:          pso
+    Liczba cząsteczek:              30
+    Wymiar przestrzeni poszukiwań:  36
+
+    ------------------------------
+    Metryki jakości modelu:
+    ------------------------------
+    - Najlepszy MSE (trening):      0.020528
+    - Najlepszy MAE:                0.113949
+    - Najlepszy RMSE:               0.143277
+    - Najlepszy R2:                 0.979566
+
+    
+
+
+    

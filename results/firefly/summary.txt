@@ -1,0 +1,241 @@
+
+    ==============================
+    PODSUMOWANIE P10_I10_T20
+    ==============================
+
+    Wykorzystany algorytm:          firefly
+    Liczba cząsteczek:              10
+    Wymiar przestrzeni poszukiwań:  36
+
+    ------------------------------
+    Metryki jakości modelu:
+    ------------------------------
+    - Najlepszy MSE (trening):      0.117787
+    - Najlepszy MAE:                0.271866
+    - Najlepszy RMSE:               0.343201
+    - Najlepszy R2:                 0.877410
+
+    
+
+
+    
+    ==============================
+    PODSUMOWANIE P10_I10_T80
+    ==============================
+
+    Wykorzystany algorytm:          firefly
+    Liczba cząsteczek:              10
+    Wymiar przestrzeni poszukiwań:  36
+
+    ------------------------------
+    Metryki jakości modelu:
+    ------------------------------
+    - Najlepszy MSE (trening):      0.054516
+    - Najlepszy MAE:                0.189164
+    - Najlepszy RMSE:               0.233487
+    - Najlepszy R2:                 0.945734
+
+    
+
+
+    
+    ==============================
+    PODSUMOWANIE P10_I50_T20
+    ==============================
+
+    Wykorzystany algorytm:          firefly
+    Liczba cząsteczek:              10
+    Wymiar przestrzeni poszukiwań:  36
+
+    ------------------------------
+    Metryki jakości modelu:
+    ------------------------------
+    - Najlepszy MSE (trening):      0.029457
+    - Najlepszy MAE:                0.131495
+    - Najlepszy RMSE:               0.171630
+    - Najlepszy R2:                 0.969342
+
+    
+
+
+    
+    ==============================
+    PODSUMOWANIE P10_I50_T80
+    ==============================
+
+    Wykorzystany algorytm:          firefly
+    Liczba cząsteczek:              10
+    Wymiar przestrzeni poszukiwań:  36
+
+    ------------------------------
+    Metryki jakości modelu:
+    ------------------------------
+    - Najlepszy MSE (trening):      0.050292
+    - Najlepszy MAE:                0.176009
+    - Najlepszy RMSE:               0.224259
+    - Najlepszy R2:                 0.949938
+
+    
+
+
+    
+    ==============================
+    PODSUMOWANIE P10_I100_T20
+    ==============================
+
+    Wykorzystany algorytm:          firefly
+    Liczba cząsteczek:              10
+    Wymiar przestrzeni poszukiwań:  36
+
+    ------------------------------
+    Metryki jakości modelu:
+    ------------------------------
+    - Najlepszy MSE (trening):      0.018453
+    - Najlepszy MAE:                0.106043
+    - Najlepszy RMSE:               0.135842
+    - Najlepszy R2:                 0.980794
+
+    
+
+
+    
+    ==============================
+    PODSUMOWANIE P10_I100_T80
+    ==============================
+
+    Wykorzystany algorytm:          firefly
+    Liczba cząsteczek:              10
+    Wymiar przestrzeni poszukiwań:  36
+
+    ------------------------------
+    Metryki jakości modelu:
+    ------------------------------
+    - Najlepszy MSE (trening):      0.034439
+    - Najlepszy MAE:                0.136818
+    - Najlepszy RMSE:               0.185578
+    - Najlepszy R2:                 0.965719
+
+    
+
+
+    
+    ==============================
+    PODSUMOWANIE P30_I10_T20
+    ==============================
+
+    Wykorzystany algorytm:          firefly
+    Liczba cząsteczek:              30
+    Wymiar przestrzeni poszukiwań:  36
+
+    ------------------------------
+    Metryki jakości modelu:
+    ------------------------------
+    - Najlepszy MSE (trening):      0.008219
+    - Najlepszy MAE:                0.057195
+    - Najlepszy RMSE:               0.090661
+    - Najlepszy R2:                 0.991445
+
+    
+
+
+    
+    ==============================
+    PODSUMOWANIE P30_I10_T80
+    ==============================
+
+    Wykorzystany algorytm:          firefly
+    Liczba cząsteczek:              30
+    Wymiar przestrzeni poszukiwań:  36
+
+    ------------------------------
+    Metryki jakości modelu:
+    ------------------------------
+    - Najlepszy MSE (trening):      0.024543
+    - Najlepszy MAE:                0.121924
+    - Najlepszy RMSE:               0.156661
+    - Najlepszy R2:                 0.975570
+
+    
+
+
+    
+    ==============================
+    PODSUMOWANIE P30_I50_T20
+    ==============================
+
+    Wykorzystany algorytm:          firefly
+    Liczba cząsteczek:              30
+    Wymiar przestrzeni poszukiwań:  36
+
+    ------------------------------
+    Metryki jakości modelu:
+    ------------------------------
+    - Najlepszy MSE (trening):      0.024907
+    - Najlepszy MAE:                0.105318
+    - Najlepszy RMSE:               0.157819
+    - Najlepszy R2:                 0.974078
+
+    
+
+
+    
+    ==============================
+    PODSUMOWANIE P30_I50_T80
+    ==============================
+
+    Wykorzystany algorytm:          firefly
+    Liczba cząsteczek:              30
+    Wymiar przestrzeni poszukiwań:  36
+
+    ------------------------------
+    Metryki jakości modelu:
+    ------------------------------
+    - Najlepszy MSE (trening):      0.024146
+    - Najlepszy MAE:                0.121825
+    - Najlepszy RMSE:               0.155389
+    - Najlepszy R2:                 0.975965
+
+    
+
+
+    
+    ==============================
+    PODSUMOWANIE P30_I100_T20
+    ==============================
+
+    Wykorzystany algorytm:          firefly
+    Liczba cząsteczek:              30
+    Wymiar przestrzeni poszukiwań:  36
+
+    ------------------------------
+    Metryki jakości modelu:
+    ------------------------------
+    - Najlepszy MSE (trening):      0.009210
+    - Najlepszy MAE:                0.078334
+    - Najlepszy RMSE:               0.095967
+    - Najlepszy R2:                 0.990415
+
+    
+
+
+    
+    ==============================
+    PODSUMOWANIE P30_I100_T80
+    ==============================
+
+    Wykorzystany algorytm:          firefly
+    Liczba cząsteczek:              30
+    Wymiar przestrzeni poszukiwań:  36
+
+    ------------------------------
+    Metryki jakości modelu:
+    ------------------------------
+    - Najlepszy MSE (trening):      0.018648
+    - Najlepszy MAE:                0.103542
+    - Najlepszy RMSE:               0.136559
+    - Najlepszy R2:                 0.981437
+
+    
+
+
+    
